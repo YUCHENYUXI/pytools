@@ -1,0 +1,16 @@
+{
+  "user_profile": {
+    "motto": "积跬步以至千里，积小流以成江海。",
+    "user_name": "User"
+  },
+  "timer_settings": {
+    "work_minutes": 25,
+    "short_break_minutes": 5,
+    "long_break_minutes": 15,
+    "auto_start_on_launch": true
+  },
+  "app_state": {
+    "total_capsules_collected": 0,
+    "last_active_date": "2025-08-31"
+  }
+}
